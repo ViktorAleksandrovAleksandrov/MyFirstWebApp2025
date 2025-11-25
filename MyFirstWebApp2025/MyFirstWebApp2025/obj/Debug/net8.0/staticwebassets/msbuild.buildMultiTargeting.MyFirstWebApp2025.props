@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MyFirstWebApp2025.props" />
+</Project>
