@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyFirstWebApp2025")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+01ea14c29ea550577e3394ba2d36fb3b9d1c71d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyFirstWebApp2025")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyFirstWebApp2025")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

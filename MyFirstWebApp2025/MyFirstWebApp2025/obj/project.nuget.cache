@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "qaqeEmgThRgEDM+ZQrR9CavM+jgMjskcUdUDX7lIJ1vZtpGOxp466mMzaLmiKg9+cORbO0oT8S4yQMG7cBcYFg==",
+  "dgSpecHash": "o2vV9MauQ73hcnnpcuC0OCJcwdMOvwaAav9Kbdiz4JkLMeWoMRamU7L321SewAYDIu+MJ75tGEsrXK+yANnXLw==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Student\\Documents\\FitnesShop\\MyFirstWebApp2025\\MyFirstWebApp2025\\MyFirstWebApp2025.csproj",
+  "projectFilePath": "C:\\Users\\Student\\Desktop\\MyFirstWebApp2025\\MyFirstWebApp2025\\MyFirstWebApp2025\\MyFirstWebApp2025.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Student\\.nuget\\packages\\azure.core\\1.35.0\\azure.core.1.35.0.nupkg.sha512",
     "C:\\Users\\Student\\.nuget\\packages\\azure.identity\\1.10.3\\azure.identity.1.10.3.nupkg.sha512",
